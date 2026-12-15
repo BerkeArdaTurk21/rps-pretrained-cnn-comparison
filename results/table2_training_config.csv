@@ -1,0 +1,20 @@
+,VGG16,ResNet50,MobileNetV2,EfficientNetB0
+Input size,224x224x3,224x224x3,224x224x3,224x224x3
+Weights,"ImageNet, include_top=False","ImageNet, include_top=False","ImageNet, include_top=False","ImageNet, include_top=False"
+Head,"GAP → Dropout(0.2) → Dense(3, softmax)","GAP → Dropout(0.2) → Dense(3, softmax)","GAP → Dropout(0.2) → Dense(3, softmax)","GAP → Dropout(0.2) → Dense(3, softmax)"
+Preprocessing,"vgg16 (caffe: BGR, mean subtraction)","resnet (caffe: BGR, mean subtraction)","mobilenet_v2 (tf: scale to [-1, 1])","efficientnet (pass-through, rescaling inside model)"
+Augmentation,"flip H, rotate ±36°, zoom ±10 %, translate ±10 %","flip H, rotate ±36°, zoom ±10 %, translate ±10 %","flip H, rotate ±36°, zoom ±10 %, translate ±10 %","flip H, rotate ±36°, zoom ±10 %, translate ±10 %"
+Batch size,32,32,32,32
+Optimizer,Adam,Adam,Adam,Adam
+Loss,sparse categorical cross-entropy,sparse categorical cross-entropy,sparse categorical cross-entropy,sparse categorical cross-entropy
+LR feature extraction,0.0001,0.0001,0.0001,0.0001
+Epochs feature extraction,15,15,15,15
+Trainable params (FE),"1,539","6,147","3,843","3,843"
+Fine-tuned block,block5,conv5 stage,block_14-16 + Conv_1,block6-7 + top_conv
+Unfrozen layers (FE→FT),3,10,10,26
+LR fine-tuning,1e-05,1e-05,1e-05,1e-05
+Epochs fine-tuning,10,10,10,10
+Trainable params (FT),"7,080,963","14,959,619","1,514,563","3,133,727"
+Checkpoint criterion,min validation loss,min validation loss,min validation loss,min validation loss
+Selected stage,fine tuning,fine tuning,fine tuning,fine tuning
+Seed,42,42,42,42

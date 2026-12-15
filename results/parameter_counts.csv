@@ -1,0 +1,5 @@
+Model,Backbone layers,Total params,Trainable (feature extraction),Trainable (fine-tuning),Unfrozen layers with weights
+VGG16,19,14716227,1539,7080963,3
+ResNet50,175,23593859,6147,14959619,10
+MobileNetV2,154,2261827,3843,1514563,10
+EfficientNetB0,238,4053414,3843,3133727,26

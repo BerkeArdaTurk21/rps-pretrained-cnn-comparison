@@ -1,0 +1,5 @@
+Class,Train,Validation,Test (official),Total
+rock,672,168,124,964
+paper,672,168,124,964
+scissors,672,168,124,964
+Total,2016,504,372,2892

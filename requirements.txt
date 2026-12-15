@@ -1,0 +1,10 @@
+# Same Keras and PyTorch versions as the training run, CPU build of PyTorch
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.11.0
+torchvision==0.26.0
+keras==3.16.0
+h5py
+numpy
+pandas
+pillow
+streamlit

@@ -1,0 +1,5 @@
+Model,Total params,Trainable params FE / FT,Model size (MB),Train time FE (s),Train time FT (s),Train time total (s),Inference ms/image (bs 32),Images/s (bs 32),Latency ms (bs 1)
+VGG16,"14,716,227","1,539 / 7,080,963",56.2,342.4,245.7,588.1,4.654,215.0,7.8
+ResNet50,"23,593,859","6,147 / 14,959,619",90.6,322.7,221.1,543.8,3.536,283.0,41.76
+MobileNetV2,"2,261,827","3,843 / 1,514,563",9.2,235.5,171.8,407.3,1.691,591.0,38.66
+EfficientNetB0,"4,053,414","3,843 / 3,133,727",16.3,272.1,176.5,448.6,1.907,525.0,44.84
