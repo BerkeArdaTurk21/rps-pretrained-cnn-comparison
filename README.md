@@ -4,6 +4,7 @@ Lab Assignment 3 — *Comparative Evaluation of Four Pretrained Deep Learning Ar
 
 VGG16, ResNet50, MobileNetV2 and EfficientNetB0 (Keras Applications, ImageNet weights, `include_top=False`) are trained with the same data split, augmentation, optimizer, learning rates, epochs and seed, then compared on accuracy, speed and size. A Streamlit app serves all four fine-tuned models.
 
+- **Live app:** <https://berke-turk-rps-pretrained-cnn-comparison.streamlit.app/>
 - **Notebook (with outputs and the answers to the 10 discussion questions):** [`notebooks/Lab3_Pretrained_CNN_Comparison.ipynb`](notebooks/Lab3_Pretrained_CNN_Comparison.ipynb) · [open in Colab](https://colab.research.google.com/github/BerkeArdaTurk21/rps-pretrained-cnn-comparison/blob/main/notebooks/Lab3_Pretrained_CNN_Comparison.ipynb)
 - **Report (6 pages):** [`report/Lab3_Report_Pretrained_CNN_Comparison.pdf`](report/Lab3_Report_Pretrained_CNN_Comparison.pdf)
 - **All measured metrics:** [`results/metrics.csv`](results/metrics.csv)
